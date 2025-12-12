@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votre Panier & Paiement | Vaibes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="header" class="js-fade-on-load">
+        <div class="container">
+            <div class="logo">
+                <a href="Index.html">
+                    <img src="Images/vaibes-logo.png" alt="Logo Vaibes">
+                </a>
+            </div> 
+            <button class="menu-toggle" aria-label="Ouvrir le menu de navigation">☰</button>
+            <nav id="navbar">
+                
+                <a href="Index.html" class="nav-link">Accueil</a>
+                <a href="packs.html" class="nav-link">NOS PACKS</a>
+                <a href="about.html" class="nav-link">À Propos</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="panier.html" class="cart-icon-link" aria-label="Voir le Panier">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-badge">0</span> </a>
+                
+                <a href="contact.html" class="cta-contact">Contactez-nous</a>
+            </div>
+            
+        </div>
+    </header>
+
+    <section id="checkout" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Finalisez Votre Commande</h2>
+            
+            <div class="checkout-grid">
+                <div class="cart-summary-area">
+                    <h3>Votre Sélection de Sponsoring</h3>
+                    <div id="cart-items-list">
+                        <p class="empty-cart-message">Votre panier est vide. <a href="packs.html">Découvrez nos packs.</a></p>
+                    </div>
+
+                    <div class="cart-total-box">
+                        <p>Sous-total : <span id="subtotal">[Montant] FCFA</span></p>
+                        <p class="grand-total">Total à Payer : <span id="grand-total">[Montant Total] FCFA</span></p>
+                    </div>
+
+                    <a href="packs.html" class="back-to-packs">← Modifier ma sélection de Packs</a>
+                </div>
+
+                <div class="payment-form-area">
+                    <h3>Vos Informations</h3>
+                    <form id="paymentForm" action="/process-payment" method="POST">
+                        
+                        <h4>1. Vos Coordonnées de Facturation</h4>
+                        <div class="form-group">
+                            <label for="checkout-name">Nom  *</label>
+                            <input type="text" id="checkout-name" name="name" required>
+                            <label for="checkout-name">Prenom  *</label>
+                            <input type="text" id="checkout-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout-email">Adresse E-mail *</label>
+                            <input type="email" id="checkout-email" name="email" required>
+                        </div>
+                        
+                        <h4>2. Mode de Paiement</h4>
+                        <div class="payment-options">
+                            <label><input type="radio" name="payment_method" value="mobile_money"> Mobile Money (Airtel, Moov...)</label>
+                            <label><input type="radio" name="payment_method" value="virement"> En Cash</label>
+                        </div>
+
+                        <div class="legal-check">
+                            <input type="checkbox" id="cgu" name="cgu" required>
+                            <label for="cgu">J'accepte les <a href="#">Conditions Générales de Vente</a> *</label>
+                        </div>
+
+                        <button type="submit" class="cta-place-order">
+                            <i class="icon-lock">🔒</i> VALIDER <span id="payment-amount-display">[Total]</span> FCFA
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer id="footer">
+    <div class="container">
+        
+        <div class="footer-grid">
+            
+            <div class="footer-col footer-branding">
+                <div class="logo-footer">Vaibes</div>
+                <p class="tagline">
+                    Amplifier votre impact. Sponsoring sportif professionnel et transparent.
+                </p>
+                <div class="social-links-pro">
+                    <a href="#" aria-label="LinkedIn">in</a> 
+                    <a href="#" aria-label="Twitter">X</a> 
+                    <a href="#" aria-label="Facebook">f</a>
+                </div>
+            </div>
+
+            <div class="footer-col footer-nav-links">
+                <h4>Navigation Rapide</h4>
+                <a href="packs.html">Nos Packs Sponsorat</a>
+                <a href="about.html">À Propos de Vaibes</a>
+                <a href="contact.html">Contactez-nous</a>
+            </div>
+
+            <div class="footer-col footer-support">
+                <h4>Support & Contact</h4>
+                <p class="contact-item">
+                    **E-mail:** <a href="mailto:contact@votre-domaine.com">contact@votre-domaine.com</a>
+                </p>
+                <p class="contact-item">
+                    **Support:** [Numéro de Téléphone]
+                </p>
+                <p class="contact-item address">
+                    [Adresse Physique du Siège (Optionnel)]
+                </p>
+            </div>
+
+            <div class="footer-col footer-legal">
+                <h4>Informations Légales</h4>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Conditions Générales de Vente (CGV)</a>
+                <a href="#">Politique de Confidentialité</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2025 Vaibes. Tous droits réservés.</p>
+        </div>
+        
+    </div>
+</footer>
+    
+    <script src="main.js"></script>
+</body>
+</html>

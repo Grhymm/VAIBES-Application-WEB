@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibes | Amplifiez Votre Impact au Cœur de l'Action</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header" class="js-fade-on-load">
+        <div class="container">
+            <div class="logo">
+                <a href="Index.html">
+                    <img src="Images/vaibes-logo.png" alt="Logo Vaibes">
+                </a>
+            </div> 
+            <button class="menu-toggle" aria-label="Ouvrir le menu de navigation">☰</button>
+            <nav id="navbar">
+                
+                <a href="Index.html" class="nav-link ">Accueil</a>
+                <a href="packs.html" class="nav-link active">NOS PACKS</a>
+                <a href="about.html" class="nav-link">À Propos</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="panier.html" class="cart-icon-link" aria-label="Voir le Panier">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-badge">0</span> </a>
+                
+                <a href="contact.html" class="cta-contact">Contactez-nous</a>
+            </div>
+            
+        </div>
+    </header>
+
+    <section id="pack-details" class="section-padding">
+        <div class="container">
+            <h1 id="pack-title" class="section-title">Chargement des détails...</h1>
+            
+            <div id="pack-content">
+                <p id="pack-description" class="lead-text"></p>
+                
+                <div class="details-grid">
+                    <div id="details-inclusions">
+                        <h3>Ce qui est inclus</h3>
+                        <ul id="inclusion-list" class="detailed-list">
+                            </ul>
+                    </div>
+                    
+                    <div id="details-engagement">
+                        <h3>Notre Promesse</h3>
+                        <p id="promise-text" class="reassurance-text"></p>
+                        <a href="packs.html" class="cta-secondary">« Retour à la Sélection des Packs</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer id="footer"></footer>
+    
+    <script>
+        // JS simple pour simuler le chargement des détails
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const packType = urlParams.get('pack');
+            
+            const packsData = {
+                'basique': {
+                    title: "Pack Basique : Phases de Poule",
+                    description: "Le soutien essentiel pour vivre l'entrée en lice de l'équipe nationale. Un engagement simple et clair.",
+                    inclusions: [
+                        "Hébergement (catégories 3/4/5★ au choix)", 
+                        "Transferts aéroport ↔ hôtel + navettes match", 
+                        "Billets pour tous les matchs du Gabon des phases de poules", 
+                        "Assistance 24/7"
+                    ],
+                    promise: "Vivez l'adrénaline des matchs cruciaux de la phase de groupe avec tout le confort et l'organisation professionnelle Vaibes."
+                },
+                'full': {
+                    title: "Pack FULL Parcours : Vivez jusqu'à la Finale",
+                    description: "Une seule offre. Une promesse : vivre l’intégralité du parcours, sans prise de risque ni gestion de prolongation.",
+                    inclusions: [
+                        "Hébergement (catégories 3/4/5★ au choix) pour toute la durée du parcours", 
+                        "Transferts aéroport ↔ hôtel + navettes match, garantis jusqu'au dernier jour", 
+                        "Billets pour TOUS les matchs du Gabon (huitièmes, quarts, demies et finale si l'équipe y parvient)", 
+                        "Accès prioritaire aux événements VIP associés (si disponibles)",
+                        "Garantie de remboursement partielle en cas d'élimination précoce"
+                    ],
+                    promise: "Nous prenons en charge toute la logistique jusqu'à la Finale. Votre seul travail est de supporter l'équipe avec fierté !"
+                }
+            };
+            
+            const data = packsData[packType] || packsData['basique']; // Fallback
+            
+            document.getElementById('pack-title').textContent = data.title;
+            document.getElementById('pack-description').textContent = data.description;
+            document.getElementById('promise-text').textContent = data.promise;
+            
+            const list = document.getElementById('inclusion-list');
+            list.innerHTML = '';
+            data.inclusions.forEach(item => {
+                const li = document.createElement('li');
+                li.innerHTML = `<span class="check-icon">✅</span> ${item}`;
+                list.appendChild(li);
+            });
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

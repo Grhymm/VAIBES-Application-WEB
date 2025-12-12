@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez l'Équipe Vaibes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header" class="js-fade-on-load">
+        <div class="container">
+            <div class="logo">
+                <a href="Index.html">
+                    <img src="Images/vaibes-logo.png" alt="Logo Vaibes">
+                </a>
+            </div> 
+            <button class="menu-toggle" aria-label="Ouvrir le menu de navigation">☰</button>
+            <nav id="navbar">
+                
+                <a href="Index.html" class="nav-link">Accueil</a>
+                <a href="packs.html" class="nav-link">NOS PACKS</a>
+                <a href="about.html" class="nav-link">À Propos</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="panier.html" class="cart-icon-link" aria-label="Voir le Panier">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-badge">0</span> </a>
+                
+                <a href="contact.html" class="cta-contact">Contactez-nous</a>
+            </div>
+            
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-hero" class="section-padding background-blue js-fade-on-load">
+            <div class="container text-center white-text">
+                <h1>Contactez l'Équipe Vaibes</h1>
+                <p>Discutons de vos objectifs et trouvons la solution de sponsoring parfaite.</p>
+            </div>
+        </section>
+
+        <section id="contact-form-section" class="section-padding">
+            <div class="container contact-grid">
+                
+                <div class="contact-form-area js-fade-on-scroll">
+                    <h3>Formulaire de Demande de Partenariat</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nom / Nom de l'entreprise</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet de la demande</label>
+                            <select id="subject" name="subject">
+                                <option>Demande d'informations sur les packs</option>
+                                <option>Demande de solution sur mesure</option>
+                                <option>Support / Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Votre message ou vos besoins</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-submit js-fade-on-scroll" style="animation-delay: 0.2s;">ENVOYER LA DEMANDE</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-area js-fade-on-scroll">
+                    <h3>Informations de Contact</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt">📍</i> 
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>[Adresse Physique de Vaibes, Libreville/Port-Gentil]</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone">📞</i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>[Numéro de Téléphone Professionnel]</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope">📧</i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:contact@vaibes.com" style="color: inherit; text-decoration: none;">contact@vaibes.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item" style="border-left: 3px solid var(--color-jaune-or); padding-left: 10px;">
+                        <i class="fas fa-clock">🕑</i>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Du Lundi au Vendredi : 9h00 - 18h00 GMT+1</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        </main>
+    
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-col footer-branding">
+                    <div class="logo-footer">VAIBES</div>
+                    <p class="tagline">Amplifiez votre impact au cœur de l'action.</p>
+                    <p>Spécialisés dans les solutions de sponsoring sportif basées sur les résultats et l'impact national.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <div class="footer-nav-links">
+                        <a href="Index.html">Accueil</a>
+                        <a href="packs.html">Nos Packs</a>
+                        <a href="about.html">À Propos de Nous</a>
+                        <a href="contact.html">Contactez-nous</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p class="contact-item"><strong>Email:</strong> <a href="mailto:contact@vaibes.com">contact@vaibes.com</a></p>
+                        <p class="contact-item"><strong>Téléphone:</strong> [Numéro de Téléphone Professionnel]</p>
+                        <p class="contact-item"><strong>Adresse:</strong> [Adresse Physique/Ville]</p>
+                    </div>
+                    
+                    <h4 style="margin-top: 25px;">Suivez-nous</h4>
+                    <div class="social-links-pro">
+                        <a href="#" aria-label="Lien vers Facebook">FB</a>
+                        <a href="#" aria-label="Lien vers Instagram">IN</a>
+                        <a href="#" aria-label="Lien vers X (Twitter)">X</a>
+                        <a href="#" aria-label="Lien vers LinkedIn">LI</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <div class="footer-legal">
+                        <a href="#">Politique de Confidentialité</a>
+                        <a href="#">Conditions Générales de Vente</a>
+                        <a href="#">Mentions Légales</a>
+                        <a href="#">FAQ Sponsoring</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; <span id="current-year">2024</span> VAIBES. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="main.js"></script>
+</body>
+</html>
